@@ -1,4 +1,4 @@
-Project was done as a part of my thesis work at Oulu University of Applied Sciences. Projects purpose was to examine and automate Unitys Tilemap system. In the project I made small game where levels are made using Tilemap system. Art is made by [Markus Nissinen](https://www.linkedin.com/in/markus-nissinen-4a71a3128/) (Link to his LinkedIn)
+Project was done as a part of my thesis work at Oulu University of Applied Sciences. Projects purpose was to examine and automate Unitys Tilemap system. In the project I made small game where levels are made using Tilemap system. Art is made by [Markus Nissinen](https://www.linkedin.com/in/markus-nissinen-4a71a3128/)
 
 Game is a 2-4 player local multiplayer game, where player has to change player characters color to pass through platform elements. Winner in the game is player who gets to finish line first or is last player alive. Players can die by going too far from first player or by dropping through objects to death.
 
