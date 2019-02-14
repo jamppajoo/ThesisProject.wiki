@@ -8,3 +8,5 @@ In the project I expanded Unity’s Tilemap system to automate tilemap changing 
 Picture: Player Changing its color to red
 
 Game mechanics are only half finished because of time limits, but automated tilemap system is working as intented. I might continue this project to make it full game.
+
+[Thesis (in finnish)](https://www.theseus.fi/bitstream/handle/10024/157072/Julin_Jan.pdf)
